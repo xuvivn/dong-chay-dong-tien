@@ -1,0 +1,24 @@
+{
+  "project": "dong-chay-dong-tien",
+  "default_language": "vi",
+  "target_age": "8-10",
+  "style_reference": "Truyện Bài học chính Block Tiền tệ Waldorf Việt Nam (sông Thu Bồn – Hội An)",
+  "total_books": 3,
+  "total_chapters": 15,
+  "total_illustrations": 15,
+  "shared_assets": {
+    "images_dir": "assets/images"
+  },
+  "languages": [
+    {
+      "code": "vi",
+      "bcp47": "vi-VN",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "title": "Dòng Chảy Đồng Tiền — Hành Trình Bên Bến Sông Thu",
+      "readme": "locales/vi/README.md",
+      "index_file": "locales/vi/story-index.json",
+      "base_dir": "locales/vi"
+    }
+  ]
+}

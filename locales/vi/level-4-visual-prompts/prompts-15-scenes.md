@@ -1,0 +1,23 @@
+# Đặc Tả Phong Cách & Đề Bài Vẽ Tay 15 Tranh Gợi Nhớ Theo Từng Ngày (Level 4)
+
+Tài liệu này mô tả đề bài vẽ tay truyền thống cho 15 bức tranh của bộ *Dòng Chảy Đồng Tiền — Hành Trình Bên Bến Sông Thu* (`image_generated: false` cho đến khi có bản vẽ thật). Phong cách chủ đạo lấy cảm hứng từ tranh **sáp ong khối (beeswax block crayons)** và **màu nước ướt-trên-ướt (wet-on-wet watercolor)** của vở chính Waldorf lớp 3–4, không chèn chữ hay số vào lòng tranh.
+
+---
+
+## Danh Sách Đề Bài Theo Từng Ngày
+
+- **Tranh 01 (Quyển I, Chương 1) — `tranh-01-dao-hoang-mai-an-tiem.png`** *(Chờ vẽ tay)*: Tranh sáp ong khối ấm áp trên giấy thô không chữ: nửa vòng mặt trời đỏ rực bên phải biển xanh, dây dưa hấu xanh mướt trĩu quả đỏ thắm trên cát vàng và mái lều tranh cùng gia đình Mai An Tiêm, xa xa là bóng cánh buồm nâu.
+- **Tranh 02 (Quyển I, Chương 2) — `tranh-02-vong-trao-doi-gom-lua-rau.png`** *(Chờ vẽ tay)*: Tranh sáp ong khối theo bố cục tam giác chuyển động tuần hoàn: chiếc bình gốm đất nung đỏ, dải lụa bảy sắc cầu vồng bay lượn và mớ rau xanh – cà tím – củ đỏ tươi nối nhau bằng ba mũi tên uốn cong trên nền giấy sáng.
+- **Tranh 03 (Quyển I, Chương 3) — `tranh-03-chiec-ruong-nang-cho-song.png`** *(Chờ vẽ tay)*: Tranh sáp ong & màu nước không chữ: cậu bé An và Bác Hai vai vác đòn gánh khiêng chiếc rương gỗ mít lớn đi qua ba quầy chợ quê rợp bóng đa: sạp gạo trắng, lò rèn đỏ lửa và hàng gốm Thanh Hà.
+- **Tranh 04 (Quyển I, Chương 4) — `tranh-04-gui-muoi-dai-ngan.png`** *(Chờ vẽ tay)*: Tranh màu nước & sáp ong không chữ: dưới mái nhà rông cao vút giữa rừng thông đại ngàn Tây Nguyên, chiếc gùi mây mở nắp lộ ra đống muối trắng lấp lánh dưới nắng vàng bên cạnh thổ cẩm, ống mật ong rừng và bó quế.
+- **Tranh 05 (Quyển I, Chương 5) — `tranh-05-dong-xu-troi-tron-dat-vuong.png`** *(Chờ vẽ tay)*: Tranh sáp ong ấm ánh vàng đồng: xâu đồng tiền xu tròn lỗ vuông buộc bằng sợi dây gai đỏ, đặt cạnh nén bạc trắng và thỏi vàng lấp lánh trước cửa hang đá vừa tạnh cơn mưa rừng.
+- **Tranh 06 (Quyển II, Chương 6) — `tranh-06-ben-faifo-cay-khe.png`** *(Chờ vẽ tay)*: Tranh màu nước ướt-trên-ướt không chữ: con chim lớn sải cánh rộng màu vàng nâu bay qua biển xanh thẫm chở người em hiền ôm chiếc túi vải nhỏ ba gang, phía xa bên bờ sông là mái ngói rêu và đèn lồng đỏ vàng của bến Faifo.
+- **Tranh 07 (Quyển II, Chương 7) — `tranh-07-to-giay-hen-chu-tin.png`** *(Chờ vẽ tay)*: Tranh sáp ong & màu nước không chữ: chiếc thuyền buồm ba cột lướt sóng nhẹ nhàng trên biển xanh sớm mai, người thuyền trưởng trên boong nâng niu tờ giấy dó gấp gọn có dấu triện son đỏ rực.
+- **Tranh 08 (Quyển II, Chương 8) — `tranh-08-lai-vien-kieu-to-tien-xanh.png`** *(Chờ vẽ tay)*: Tranh màu nước ấm áp không chữ: cây cầu gỗ mái ngói âm dương Lai Viễn Kiều cong cong soi bóng xuống mặt nước sông Hoài xanh biếc giữa hàng tường vàng phố cổ và hoa giấy đỏ.
+- **Tranh 09 (Quyển II, Chương 9) — `tranh-09-quan-nuoc-dem-tien-thoi.png`** *(Chờ vẽ tay)*: Tranh sáp ong khối không chữ: gian quán nước nhỏ rợp bóng cây bàng đầu ngõ với bình gốm đựng trà thảo mộc, đĩa kẹo và đôi bàn tay đặt ngay ngắn từng tờ tiền màu lên lòng bàn tay khách.
+- **Tranh 10 (Quyển II, Chương 10) — `tranh-10-hom-tien-so-thu-chi.png`** *(Chờ vẽ tay)*: Tranh màu nước & sáp ong không chữ: trên mặt bàn thợ mộc vàng ấm ánh đèn dầu, chiếc hòm tiền gỗ mít mở nắp bên cạnh cuốn sổ bìa nâu kẻ cột thẳng hàng và chiếc bàn tính gỗ.
+- **Tranh 11 (Quyển III, Chương 11) — `tranh-11-chanh-niem-bien-cat.png`** *(Chờ vẽ tay)*: Tranh màu nước ướt-trên-ướt sâu lắng: ánh đèn lồng vàng dịu đêm hội hòa quyện vào hình ảnh sa mạc cát vàng mênh mông dưới mặt trời lặn đỏ rực và dáng chàng lữ khách điềm tĩnh bước đi.
+- **Tranh 12 (Quyển III, Chương 12) — `tranh-12-bang-gia-mot-con-so.png`** *(Chờ vẽ tay)*: Tranh sáp ong khối không chữ: tấm bảng gỗ nâu sẫm đặt ngay ngắn bên khay chong chóng gỗ, bình hoa gốm nhỏ và ly trà mật ong dưới ánh nắng hiên nhà.
+- **Tranh 13 (Quyển III, Chương 13) — `tranh-13-ba-hu-gom-song-thu.png`** *(Chờ vẽ tay)*: Tranh màu nước & sáp ong không chữ: ba chiếc hũ gốm đất nung đỏ au có nắp gỗ mít đặt cạnh nhau trên kệ gỗ bên khung cửa sổ mở rộng nhìn ra dòng sông Thu Bồn chảy hiền hòa ra biển.
+- **Tranh 14 (Quyển III, Chương 14) — `tranh-14-chay-thu-truoc-ngay-hoi.png`** *(Chờ vẽ tay)*: Tranh sáp ong tươi sáng không chữ: bốn bạn nhỏ quây quần quanh sạp gỗ dưới bóng cây bàng rà soát khay hàng, giỏ chong chóng, hộp tiền gỗ và cuốn sổ dưới sự hướng dẫn hiền hậu của người thợ mộc.
+- **Tranh 15 (Quyển III, Chương 15) — `tranh-15-phien-cho-thu-bon.png`** *(Chờ vẽ tay)*: Tranh màu nước ướt-trên-ướt rực rỡ không chữ: bãi cỏ ven sông Thu Bồn rộn ràng cờ phướn và đèn lồng đỏ vàng lúc chiều tà, các gia đình, em nhỏ và người thợ đứng thành vòng tròn ấm áp bên bến nước lấp lánh ánh hoàng hôn.

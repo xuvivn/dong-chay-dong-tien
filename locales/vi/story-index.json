@@ -1,0 +1,651 @@
+{
+  "title": "Dòng Chảy Đồng Tiền — Hành Trình Bên Bến Sông Thu",
+  "language": "vi",
+  "target_age": "8–10 tuổi",
+  "style_reference": "Truyện Bài học chính Block Tiền tệ Waldorf Việt Nam (sông Thu Bồn – Hội An)",
+  "total_books": 3,
+  "total_chapters": 15,
+  "total_illustrations": 15,
+  "levels": [
+    {
+      "level": 0,
+      "name": "Không gian bối cảnh, Linh hồn bộ truyện & Tài liệu Bài học chính",
+      "dir": "level-0-context",
+      "overview_file": "level-0-context/00-epic-soul-overview.md",
+      "ancient_books_dir": "level-0-context/ancient-texts",
+      "ancient_books": [
+        {
+          "id": "bai-tho-block-tien-te",
+          "title": "Khẩu Hiệu & Bài Thơ 12 Câu Block Tiền Tệ",
+          "category": "tu-lieu",
+          "file": "level-0-context/ancient-texts/bai-tho-block-tien-te.md"
+        },
+        {
+          "id": "goi-y-bai-hoc-chinh-15-ngay",
+          "title": "Gợi Ý Hoạt Động Bài Học Chính 15 Ngày (Lớp 3–4)",
+          "category": "tu-lieu",
+          "file": "level-0-context/ancient-texts/goi-y-bai-hoc-chinh-15-ngay.md"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Toàn văn câu chuyện (Độ tuổi 8–10 tuổi · 15 Ngày)",
+      "dir": "level-1-full-text",
+      "files": [
+        "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Dàn ý chi tiết (Độ tuổi 8–10 tuổi · 15 Chương)",
+      "dir": "level-2-detailed-outline",
+      "files": [
+        "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Dàn ý tóm tắt chuẩn mực (15 Chương)",
+      "dir": "level-3-summary-outline",
+      "file": "level-3-summary-outline/chapter-summaries.md"
+    },
+    {
+      "level": 4,
+      "name": "Tranh gợi nhớ thuần hình ảnh (15 Tranh theo từng Ngày)",
+      "dir": "level-4-visual-prompts",
+      "gallery_file": "level-4-visual-prompts/illustration-gallery.md",
+      "images_dir": "assets/images",
+      "prompt_spec_file": "level-4-visual-prompts/prompts-15-scenes.md"
+    }
+  ],
+  "books": [
+    {
+      "id": "quyen-1",
+      "number": 1,
+      "slug": "quyen-1-tu-doi-ban-tay-den-dong-xu-tron",
+      "title": "Quyển I: Từ Đôi Bàn Tay Đến Đồng Xu Tròn",
+      "subtitle": "Tuần 1 (Ngày 1–5) — Lao động, Vật đổi vật, Muối đại ngàn và Đồng xu Trời tròn Đất vuông",
+      "is_epilogue": false,
+      "illustration_style": "beeswax_crayon_and_wet_on_wet_watercolor",
+      "total_chapters": 5,
+      "level_0_file": "level-0-context/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+      "level_1_file": "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+      "level_2_file": "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md"
+    },
+    {
+      "id": "quyen-2",
+      "number": 2,
+      "slug": "quyen-2-chu-tin-ben-faifo-va-hom-tien",
+      "title": "Quyển II: Chữ Tín Bến Faifo Và Bài Học Trong Hòm Tiền",
+      "subtitle": "Tuần 2 (Ngày 6–10) — Thương cảng Hội An, Cây Khế, Giấy hẹn, Lai Viễn Kiều và Sổ thu chi",
+      "is_epilogue": false,
+      "illustration_style": "beeswax_crayon_and_wet_on_wet_watercolor",
+      "total_chapters": 5,
+      "level_0_file": "level-0-context/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+      "level_1_file": "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+      "level_2_file": "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md"
+    },
+    {
+      "id": "quyen-3",
+      "number": 3,
+      "slug": "quyen-3-buon-ban-chanh-niem-va-phien-cho-song-thu",
+      "title": "Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu",
+      "subtitle": "Tuần 3 (Ngày 11–15) — Chánh niệm, Bảng giá rõ ràng, Ba hũ gốm và Phiên chợ đón mẹ cha",
+      "is_epilogue": false,
+      "illustration_style": "beeswax_crayon_and_wet_on_wet_watercolor",
+      "total_chapters": 5,
+      "level_0_file": "level-0-context/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+      "level_1_file": "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+      "level_2_file": "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "tranh-01",
+      "number": 1,
+      "global_number": 1,
+      "book_id": "quyen-1",
+      "chapter_number": 1,
+      "chapters_ref": "Chương 1 (Ngày 1)",
+      "title": "Đảo Hoang Đỏ Nắng Và Dây Dưa Của Mai An Tiêm",
+      "image": "assets/images/tranh-01-dao-hoang-mai-an-tiem.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-02",
+      "number": 2,
+      "global_number": 2,
+      "book_id": "quyen-1",
+      "chapter_number": 2,
+      "chapters_ref": "Chương 2 (Ngày 2)",
+      "title": "Vòng Trao Đổi Bình Gốm – Tơ Lụa – Rau Xanh Và Thuyền Chử Đồng Tử",
+      "image": "assets/images/tranh-02-vong-trao-doi-gom-lua-rau.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-03",
+      "number": 3,
+      "global_number": 3,
+      "book_id": "quyen-1",
+      "chapter_number": 3,
+      "chapters_ref": "Chương 3 (Ngày 3)",
+      "title": "Chiếc Rương Gỗ Nặng Giữa Ba Gian Hàng Chợ Sông",
+      "image": "assets/images/tranh-03-chiec-ruong-nang-cho-song.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-04",
+      "number": 4,
+      "global_number": 4,
+      "book_id": "quyen-1",
+      "chapter_number": 4,
+      "chapters_ref": "Chương 4 (Ngày 4)",
+      "title": "Gùi Muối Trắng Lấp Lánh Dưới Nắng Đại Ngàn Tây Nguyên",
+      "image": "assets/images/tranh-04-gui-muoi-dai-ngan.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-05",
+      "number": 5,
+      "global_number": 5,
+      "book_id": "quyen-1",
+      "chapter_number": 5,
+      "chapters_ref": "Chương 5 (Ngày 5)",
+      "title": "Đồng Xu Trời Tròn Đất Vuông Và Nén Bạc Thỏi Vàng",
+      "image": "assets/images/tranh-05-dong-xu-troi-tron-dat-vuong.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-06",
+      "number": 6,
+      "global_number": 6,
+      "book_id": "quyen-2",
+      "chapter_number": 6,
+      "chapters_ref": "Chương 6 (Ngày 6)",
+      "title": "Bến Faifo Đèn Lồng Và Cây Khế Túi Ba Gang",
+      "image": "assets/images/tranh-06-ben-faifo-cay-khe.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-07",
+      "number": 7,
+      "global_number": 7,
+      "book_id": "quyen-2",
+      "chapter_number": 7,
+      "chapters_ref": "Chương 7 (Ngày 7)",
+      "title": "Chiếc Thuyền Nhẹ Lướt Sóng Nhờ Tờ Giấy Hẹn Đóng Triện Chữ Tín",
+      "image": "assets/images/tranh-07-to-giay-hen-chu-tin.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-08",
+      "number": 8,
+      "global_number": 8,
+      "book_id": "quyen-2",
+      "chapter_number": 8,
+      "chapters_ref": "Chương 8 (Ngày 8)",
+      "title": "Lai Viễn Kiều Soi Bóng Nước Và Tờ Tiền Xanh Hai Mươi Nghìn",
+      "image": "assets/images/tranh-08-lai-vien-kieu-to-tien-xanh.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-09",
+      "number": 9,
+      "global_number": 9,
+      "book_id": "quyen-2",
+      "chapter_number": 9,
+      "chapters_ref": "Chương 9 (Ngày 9)",
+      "title": "Quán Nước Nhỏ Đầu Ngõ Và Bàn Tay Đếm Tiền Thối Tròn Chục",
+      "image": "assets/images/tranh-09-quan-nuoc-dem-tien-thoi.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-10",
+      "number": 10,
+      "global_number": 10,
+      "book_id": "quyen-2",
+      "chapter_number": 10,
+      "chapters_ref": "Chương 10 (Ngày 10)",
+      "title": "Hòm Tiền Gỗ Mở Nắp Bên Cuốn Sổ Thu Chi Minh Bạch",
+      "image": "assets/images/tranh-10-hom-tien-so-thu-chi.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-11",
+      "number": 11,
+      "global_number": 11,
+      "book_id": "quyen-3",
+      "chapter_number": 11,
+      "chapters_ref": "Chương 11 (Ngày 11)",
+      "title": "Chén Trà Ấm Đêm Hội Và Chàng Lữ Khách Đi Qua Biển Cát",
+      "image": "assets/images/tranh-11-chanh-niem-bien-cat.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-12",
+      "number": 12,
+      "global_number": 12,
+      "book_id": "quyen-3",
+      "chapter_number": 12,
+      "chapters_ref": "Chương 12 (Ngày 12)",
+      "title": "Tấm Bảng Giá Gỗ Một Con Số Rõ Ràng Giữa Phố Cổ",
+      "image": "assets/images/tranh-12-bang-gia-mot-con-so.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-13",
+      "number": 13,
+      "global_number": 13,
+      "book_id": "quyen-3",
+      "chapter_number": 13,
+      "chapters_ref": "Chương 13 (Ngày 13)",
+      "title": "Ba Chiếc Hũ Gốm Thanh Hà Bên Dòng Nước Sông Thu",
+      "image": "assets/images/tranh-13-ba-hu-gom-song-thu.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-14",
+      "number": 14,
+      "global_number": 14,
+      "book_id": "quyen-3",
+      "chapter_number": 14,
+      "chapters_ref": "Chương 14 (Ngày 14)",
+      "title": "Buổi Chạy Thử Rộn Ràng Trước Ngày Hội Bến Sông",
+      "image": "assets/images/tranh-14-chay-thu-truoc-ngay-hoi.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-15",
+      "number": 15,
+      "global_number": 15,
+      "book_id": "quyen-3",
+      "chapter_number": 15,
+      "chapters_ref": "Chương 15 (Ngày 15)",
+      "title": "Phiên Chợ Thu Bồn Rực Nắng Đón Mẹ Cha",
+      "image": "assets/images/tranh-15-phien-cho-thu-bon.png",
+      "image_generated": false
+    }
+  ],
+  "chapters": [
+    {
+      "id": "quyen-1-chuong-01",
+      "global_number": 1,
+      "book_id": "quyen-1",
+      "chapter_number": 1,
+      "section": "Quyển I: Từ Đôi Bàn Tay Đến Đồng Xu Tròn",
+      "title": "Xưởng Nhỏ Bên Sông Và Hòn Đảo Của Mai An Tiêm",
+      "is_epilogue": false,
+      "illustration_id": "tranh-01",
+      "image": "assets/images/tranh-01-dao-hoang-mai-an-tiem.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-tu-doi-ban-tay-den-dong-xu-tron.md"
+        },
+        "level_1": "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_2": "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-01-dao-hoang-mai-an-tiem.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-02",
+      "global_number": 2,
+      "book_id": "quyen-1",
+      "chapter_number": 2,
+      "section": "Quyển I: Từ Đôi Bàn Tay Đến Đồng Xu Tròn",
+      "title": "Chiếc Bình Gốm Đổi Bó Rau Và Bến Chợ Chử Đồng Tử",
+      "is_epilogue": false,
+      "illustration_id": "tranh-02",
+      "image": "assets/images/tranh-02-vong-trao-doi-gom-lua-rau.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-tu-doi-ban-tay-den-dong-xu-tron.md"
+        },
+        "level_1": "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_2": "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-02-vong-trao-doi-gom-lua-rau.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-03",
+      "global_number": 3,
+      "book_id": "quyen-1",
+      "chapter_number": 3,
+      "section": "Quyển I: Từ Đôi Bàn Tay Đến Đồng Xu Tròn",
+      "title": "Chiếc Rương Nặng Ở Phiên Chợ Đổi Gạo",
+      "is_epilogue": false,
+      "illustration_id": "tranh-03",
+      "image": "assets/images/tranh-03-chiec-ruong-nang-cho-song.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-tu-doi-ban-tay-den-dong-xu-tron.md"
+        },
+        "level_1": "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_2": "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-03-chiec-ruong-nang-cho-song.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-04",
+      "global_number": 4,
+      "book_id": "quyen-1",
+      "chapter_number": 4,
+      "section": "Quyển I: Từ Đôi Bàn Tay Đến Đồng Xu Tròn",
+      "title": "Hạt Muối Lên Đại Ngàn",
+      "is_epilogue": false,
+      "illustration_id": "tranh-04",
+      "image": "assets/images/tranh-04-gui-muoi-dai-ngan.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-tu-doi-ban-tay-den-dong-xu-tron.md"
+        },
+        "level_1": "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_2": "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-04-gui-muoi-dai-ngan.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-05",
+      "global_number": 5,
+      "book_id": "quyen-1",
+      "chapter_number": 5,
+      "section": "Quyển I: Từ Đôi Bàn Tay Đến Đồng Xu Tròn",
+      "title": "Đồng Xu Trời Tròn Đất Vuông",
+      "is_epilogue": false,
+      "illustration_id": "tranh-05",
+      "image": "assets/images/tranh-05-dong-xu-troi-tron-dat-vuong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-tu-doi-ban-tay-den-dong-xu-tron.md"
+        },
+        "level_1": "level-1-full-text/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_2": "level-2-detailed-outline/book-1-tu-doi-ban-tay-den-dong-xu-tron.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-05-dong-xu-troi-tron-dat-vuong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-06",
+      "global_number": 6,
+      "book_id": "quyen-2",
+      "chapter_number": 6,
+      "section": "Quyển II: Chữ Tín Bến Faifo Và Bài Học Trong Hòm Tiền",
+      "title": "Bến Faifo, Kẻ Gian Thương Và Cây Khế Túi Ba Gang",
+      "is_epilogue": false,
+      "illustration_id": "tranh-06",
+      "image": "assets/images/tranh-06-ben-faifo-cay-khe.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-chu-tin-ben-faifo-va-hom-tien.md"
+        },
+        "level_1": "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_2": "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-06-ben-faifo-cay-khe.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-07",
+      "global_number": 7,
+      "book_id": "quyen-2",
+      "chapter_number": 7,
+      "section": "Quyển II: Chữ Tín Bến Faifo Và Bài Học Trong Hòm Tiền",
+      "title": "Tờ Giấy Hẹn Và Sức Nặng Của Chữ Tín",
+      "is_epilogue": false,
+      "illustration_id": "tranh-07",
+      "image": "assets/images/tranh-07-to-giay-hen-chu-tin.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-chu-tin-ben-faifo-va-hom-tien.md"
+        },
+        "level_1": "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_2": "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-07-to-giay-hen-chu-tin.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-08",
+      "global_number": 8,
+      "book_id": "quyen-2",
+      "chapter_number": 8,
+      "section": "Quyển II: Chữ Tín Bến Faifo Và Bài Học Trong Hòm Tiền",
+      "title": "Lai Viễn Kiều Và Những Miền Đất Trên Tờ Tiền Việt",
+      "is_epilogue": false,
+      "illustration_id": "tranh-08",
+      "image": "assets/images/tranh-08-lai-vien-kieu-to-tien-xanh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-chu-tin-ben-faifo-va-hom-tien.md"
+        },
+        "level_1": "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_2": "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-08-lai-vien-kieu-to-tien-xanh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-09",
+      "global_number": 9,
+      "book_id": "quyen-2",
+      "chapter_number": 9,
+      "section": "Quyển II: Chữ Tín Bến Faifo Và Bài Học Trong Hòm Tiền",
+      "title": "Quán Nước Nhỏ Và Cách Đếm Tiền Thối",
+      "is_epilogue": false,
+      "illustration_id": "tranh-09",
+      "image": "assets/images/tranh-09-quan-nuoc-dem-tien-thoi.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-chu-tin-ben-faifo-va-hom-tien.md"
+        },
+        "level_1": "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_2": "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-09-quan-nuoc-dem-tien-thoi.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-10",
+      "global_number": 10,
+      "book_id": "quyen-2",
+      "chapter_number": 10,
+      "section": "Quyển II: Chữ Tín Bến Faifo Và Bài Học Trong Hòm Tiền",
+      "title": "Hòm Tiền Nặng Tay Nhưng Sao Lại Lỗ?",
+      "is_epilogue": false,
+      "illustration_id": "tranh-10",
+      "image": "assets/images/tranh-10-hom-tien-so-thu-chi.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-chu-tin-ben-faifo-va-hom-tien.md"
+        },
+        "level_1": "level-1-full-text/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_2": "level-2-detailed-outline/book-2-chu-tin-ben-faifo-va-hom-tien.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-10-hom-tien-so-thu-chi.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-11",
+      "global_number": 11,
+      "book_id": "quyen-3",
+      "chapter_number": 11,
+      "section": "Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu",
+      "title": "Hội Cuối Năm Và Bàn Tay Chánh Niệm",
+      "is_epilogue": false,
+      "illustration_id": "tranh-11",
+      "image": "assets/images/tranh-11-chanh-niem-bien-cat.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+        },
+        "level_1": "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_2": "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-11-chanh-niem-bien-cat.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-12",
+      "global_number": 12,
+      "book_id": "quyen-3",
+      "chapter_number": 12,
+      "section": "Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu",
+      "title": "Tấm Bảng Giá Một Con Số Rõ Ràng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-12",
+      "image": "assets/images/tranh-12-bang-gia-mot-con-so.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+        },
+        "level_1": "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_2": "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-12-bang-gia-mot-con-so.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-13",
+      "global_number": 13,
+      "book_id": "quyen-3",
+      "chapter_number": 13,
+      "section": "Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu",
+      "title": "Ba Chiếc Hũ Gốm Và Dòng Nước Sông Thu",
+      "is_epilogue": false,
+      "illustration_id": "tranh-13",
+      "image": "assets/images/tranh-13-ba-hu-gom-song-thu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+        },
+        "level_1": "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_2": "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-13-ba-hu-gom-song-thu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-14",
+      "global_number": 14,
+      "book_id": "quyen-3",
+      "chapter_number": 14,
+      "section": "Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu",
+      "title": "Buổi Chạy Thử Trước Ngày Hội",
+      "is_epilogue": false,
+      "illustration_id": "tranh-14",
+      "image": "assets/images/tranh-14-chay-thu-truoc-ngay-hoi.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+        },
+        "level_1": "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_2": "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-14-chay-thu-truoc-ngay-hoi.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-15",
+      "global_number": 15,
+      "book_id": "quyen-3",
+      "chapter_number": 15,
+      "section": "Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu",
+      "title": "Phiên Chợ Thu Bồn — Tiền Đi Nuôi Sống, Đượm Tình Chúng Ta",
+      "is_epilogue": false,
+      "illustration_id": "tranh-15",
+      "image": "assets/images/tranh-15-phien-cho-thu-bon.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md"
+        },
+        "level_1": "level-1-full-text/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_2": "level-2-detailed-outline/book-3-buon-ban-chanh-niem-va-phien-cho-song-thu.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/tranh-15-phien-cho-thu-bon.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-15-scenes.md"
+        }
+      }
+    }
+  ]
+}
