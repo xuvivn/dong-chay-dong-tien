@@ -19,7 +19,7 @@ Từ câu chuyện người chăn cừu đi qua sa mạc trong Chương 11, tấ
 ## 4. Hướng Dẫn Phát Âm, Thuật Ngữ & Hình Tượng
 
 | Tên / Thuật ngữ | Phát âm / Ghi chú | Ý nghĩa & Ngữ cảnh |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **Chánh niệm** | Chánh niệm | Làm việc gì trọn vẹn với việc đó, không gấp, không ẩu (Chương 11) |
 | **Một con số rõ ràng** | Một con số rõ ràng | Niêm yết giá minh bạch, không nói thách, không phân biệt hai giá (Chương 12) |
 | **Ba chiếc hũ gốm** | Tiêu dùng – Để dành – Sẻ chia | Ba dòng chảy lành mạnh của đồng tiền (Chương 13) |

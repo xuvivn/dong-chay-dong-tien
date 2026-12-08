@@ -18,7 +18,7 @@ Quyển I đặt nền móng cho toàn bộ nhận thức về tiền tệ của
 ## 4. Hướng Dẫn Phát Âm, Thuật Ngữ & Hình Tượng
 
 | Tên / Thuật ngữ | Phát âm / Ghi chú | Ý nghĩa & Ngữ cảnh |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **Thu Bồn** | Thu Bồn | Con sông lớn xứ Quảng nối đại ngàn với phố cảng Hội An |
 | **Kim Bồng** | Kim Bồng | Làng mộc nổi tiếng bên sông Thu Bồn, nơi đặt xưởng Bác Hai |
 | **Thanh Hà** | Thanh Hà | Làng gốm đất nung bên sông Thu Bồn |

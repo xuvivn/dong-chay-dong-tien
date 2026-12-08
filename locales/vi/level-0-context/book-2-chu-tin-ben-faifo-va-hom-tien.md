@@ -17,7 +17,7 @@ Quyển II đưa An rời bến làng quê để bước vào dòng chảy sôi 
 ## 4. Hướng Dẫn Phát Âm, Thuật Ngữ & Hình Tượng
 
 | Tên / Thuật ngữ | Phát âm / Ghi chú | Ý nghĩa & Ngữ cảnh |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **Faifo** | Phai-phô | Tên gọi quốc tế xưa của thương cảng Hội An (TK XVI–XIX) |
 | **Lai Viễn Kiều** | Lai Viễn Kiều | Chùa Cầu Hội An (*Lai* 來: đến, *Viễn* 遠: xa, *Kiều* 橋: cầu), in trên tờ `20.000đ` |
 | **Giấy hẹn** | Giấy hẹn | Chứng thư hẹn trả tiền giữa các thương hiệu uy tín — tiền thân của tiền giấy |
