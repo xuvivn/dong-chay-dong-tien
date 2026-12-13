@@ -25,14 +25,14 @@
 - Kết chương với câu hỏi treo: thứ *"tiền"* phú ông đựng trong rương nhỏ để đi buôn trên đại ngàn là gì?
 
 ### Chương 4: Hạt Muối Lên Đại Ngàn
-- Giao rương nhỏ xong, An và Bác Hai theo đoàn buôn gùi hàng vượt dốc lên buôn làng Tây Nguyên đổi thổ cẩm, mật ong, quế, thảo dược.
+- Giao rương nhỏ xong (phú ông nhờ người làm đổi sẵn gạo mang về xưởng Bác Hai), An và Bác Hai theo đoàn buôn gùi hàng vượt dốc suốt ba ngày lên buôn làng Tây Nguyên đổi thổ cẩm, mật ong, quế, thảo dược.
 - Rương và gùi mở ra toàn muối trắng — bà con trong buôn đón nhận quý như báu vật.
 - Già làng và Bác Hai giải thích tầm quan trọng sinh tồn của muối: giữ khỏe thần kinh – tiêu hóa, bảo quản thịt cá suốt mùa mưa rừng, công phu phơi muối biển, gọn nhẹ và dễ chia nhỏ.
 - Nhắc chuyện tiền lương bằng muối thời La Mã cổ đại (*salarium* → *salary*).
 
 ### Chương 5: Đồng Xu Trời Tròn Đất Vuông
 - Đường về gặp mưa rừng khiến An nhận ra muối sẽ tan nếu ướt, vỏ ốc dễ vỡ, dao nặng nguy hiểm, thóc gạo dễ mối mọt.
-- Bác Hai lấy xâu đồng xu tròn lỗ vuông ra giải thích biểu tượng *Trời tròn, Đất vuông*, cách xâu chuỗi mang đi xa cùng nén bạc, thỏi vàng cho giao dịch lớn.
+- Ông phú ông mở túi lấy những đồng xu tròn lỗ vuông nhà vua mới đúc ban hành cùng nén bạc nhỏ; Bác Hai giải thích biểu tượng *Trời tròn, Đất vuông* và cách xâu chuỗi mang đi xa.
 - Đúc kết bốn phẩm chất của đồng tiền tốt: bền bỉ, gọn nhẹ, dễ chia nhỏ và được mọi người tin cậy.
 
 ---
@@ -41,7 +41,7 @@
 
 ### Chương 6: Bến Faifo, Kẻ Gian Thương Và Cây Khế Túi Ba Gang
 - Hai bác cháu xuôi ghe giao gỗ tại thương cảng Hội An (bến Faifo thế kỷ XVI–XIX) sầm uất thuyền buồm.
-- An chứng kiến kẻ gian thương dùng cân đòn khoét rỗng và giấu khoanh gỗ trong xâu tiền lừa bác nông dân bán tiêu, bị cụ già coi bến phát hiện.
+- An chứng kiến kẻ gian thương dùng cân đòn đục đáy đổ thêm chì nặng và giấu khoanh gỗ trong xâu tiền lừa bác nông dân bán tiêu, bị cụ già coi bến phát hiện.
 - Đêm về xưởng, Bác Hai kể *Sự tích Cây Khế* với bài học *"Biết đủ thì nhẹ cánh / Tham lam thì đắm thuyền."*
 
 ### Chương 7: Tờ Giấy Hẹn Và Sức Nặng Của Chữ Tín
@@ -62,7 +62,7 @@
 
 ### Chương 10: Hòm Tiền Nặng Tay Nhưng Sao Lại Lỗ?
 - Chiều về, An vui mừng khoe hòm tiền đầy `280.000đ` doanh thu từ buổi bán hàng.
-- Bác Hai cùng An cộng lại toàn bộ tiền vốn mua chanh, mật ong, trà, kẹo, đá lạnh, củi đun và ly sứt mẻ hết `300.000đ`, hóa ra bị lỗ `20.000đ`.
+- Bác Hai cùng An cộng lại toàn bộ tiền vốn mua chanh, đường phèn, mật ong, trà, kẹo, đá lạnh, củi đun và ly sứt mẻ hết `300.000đ`, hóa ra bị lỗ `20.000đ`.
 - An buồn thiu rồi được Bác Hai an ủi, hướng dẫn kẻ cuốn **sổ thu chi minh bạch** hai cột Thu – Chi.
 - An hiểu rõ bốn khái niệm nền tảng: **Vốn – Doanh thu – Lãi – Lỗ**.
 
@@ -71,7 +71,7 @@
 ## Quyển III: Buôn Bán Chánh Niệm Và Phiên Chợ Sông Thu (5 Chương)
 
 ### Chương 11: Hội Cuối Năm Và Bàn Tay Chánh Niệm
-- Đêm hội cuối năm đông khách, An ham bán nhanh nên làm gấp, làm ẩu, đổ nước và suýt thối nhầm tiền.
+- Đêm hội hoa đăng dịp cuối năm ở bến phố đông khách, An ham bán nhanh nên làm gấp, làm ẩu, đổ nước và suýt thối nhầm tiền.
 - Bác Hai treo bảng xin chờ một nhịp, rót chén trà ấm cho An và kể chuyện chàng trai trẻ băng qua sa mạc giữ lòng bình tĩnh.
 - Thấm câu *"Khi ta ăn thì ta chỉ ăn; khi ta đi trên sa mạc thì chỉ đi trên sa mạc; khi ta làm việc thì chỉ làm việc"*, An trở lại quầy với đôi tay chánh niệm, làm đâu chắc đó.
 
@@ -83,7 +83,7 @@
 ### Chương 13: Ba Chiếc Hũ Gốm Và Dòng Nước Sông Thu
 - Bác Hai mang về ba chiếc hũ gốm Thanh Hà đặt trên kệ xưởng, dán nhãn **Tiêu dùng – Để dành – Sẻ chia**.
 - Ngồi bên bến sông nhìn dòng nước chảy hiền hòa đối lập với vũng ao tù đục ngầu, Bác Hai giảng: *"Tiền cũng giống như nước sông Thu, chỉ chảy thông và giữ lại phù sa thì đất mới tốt; giữ khư khư như ao tù thì nước sẽ đục."*
-- Hai bác cháu thực hành chia tiền lãi vào ba hũ cân bằng cả ba dòng chảy.
+- Hai bác cháu thực hành chia `120.000đ` tiền lãi vào ba hũ (`60.000đ` Tiêu dùng, `40.000đ` Để dành, `20.000đ` Sẻ chia) cân bằng cả ba dòng chảy.
 
 ### Chương 14: Buổi Chạy Thử Trước Ngày Hội
 - Chiều trước ngày hội, Bác Hai cùng An và các bạn nhỏ hàng xóm (Minh, Hoa, Tí) tổ chức buổi chạy thử trước khi mở phiên chợ.

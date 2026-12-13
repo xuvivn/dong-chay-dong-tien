@@ -8,7 +8,7 @@
 - **Nhân vật & Hình tượng trung tâm:** An, Bác Hai, khách đi hội cuối năm bên sông Thu Bồn, chàng chăn cừu trẻ đi qua biển cát (tinh thần *Nhà giả kim*).
 - **Câu chốt:** *"Khi ta ăn thì ta chỉ ăn. Khi ta đi trên sa mạc thì chỉ đi trên sa mạc. Khi ta làm việc thì chỉ làm việc."*
 - **Diễn biến chi tiết:**
-  - Đêm hội cuối năm khách đông nghịt; An sốt ruột muốn bán nhanh nên gấp gáp, làm đổ nước chanh ra bàn và suýt thối nhầm tiền.
+  - Đêm hội hoa đăng dịp cuối năm ở bến phố đông nghịt khách; An sốt ruột muốn bán nhanh nên gấp gáp, làm đổ nước chanh ra bàn và suýt thối nhầm tiền.
   - Bác Hai nhẹ nhàng treo bảng xin chờ một nhịp, mời An uống chén trà ấm sau rèm tre.
   - Bác Hai kể câu chuyện chàng trai trẻ băng qua sa mạc đầy bão cát vẫn giữ trọn sự bình tĩnh nhờ toàn tâm trong từng việc hiện tại.
   - An quay lại quầy với thái độ **chánh niệm** (*không gấp, không ẩu*), phục vụ trôi chảy và an yên suốt đêm hội.
@@ -30,7 +30,7 @@
 - **Diễn biến chi tiết:**
   - Bác Hai sang làng gốm Thanh Hà chọn ba chiếc hũ đất nung giống nhau đặt lên kệ gỗ xưởng mộc, dán nhãn *Tiêu dùng*, *Để dành*, *Sẻ chia*.
   - Ra bờ sông nhìn dòng nước chảy hiền hòa đối lập với vũng nước đọng rêu xanh, Bác Hai giảng câu ẩn dụ về dòng chảy của đồng tiền.
-  - Hai bác cháu thực hành chia tiền lãi mẫu vào ba hũ: nuôi sống xưởng/lớp học, giữ phù sa phòng bão gió và san sẻ cho cộng đồng để giữ lòng trong lành.
+  - Hai bác cháu thực hành chia `120.000đ` tiền lãi mẫu vào ba hũ: `60.000đ` vào hũ Tiêu dùng nuôi sống xưởng/lớp học, `40.000đ` vào hũ Để dành giữ phù sa phòng bão gió và `20.000đ` vào hũ Sẻ chia cho cộng đồng để giữ lòng trong lành.
 - **Ý nghĩa / Điểm nhấn kể chuyện:** Hình thành tư duy tài chính lành mạnh, hài hòa giữa hưởng thụ, dự phòng và lòng biết ơn cộng đồng.
 
 ### Chương 14: Buổi Chạy Thử Trước Ngày Hội
@@ -40,7 +40,7 @@
   - Chiều trước ngày hội, Bác Hai hãm nhịp háo hức của nhóm nhỏ để tổ chức buổi chạy thử như thợ mộc kiểm tra thuyền trước khi hạ thủy.
   - Cả nhóm rà soát tiền lẻ thối lại, sắp xếp hàng hóa sạch sẽ, chuẩn bị sổ thu chi và đặt bảng giá ngay ngắn.
   - Chia ba nhóm vai trò rõ ràng và luyện tập chào khách bằng hai tay, trao hàng cẩn thận, đếm tiền thối rành rọt.
-  - Qua ba lượt đóng vai với Bác Hai làm khách thử, các bạn tự phát hiện lỗi nhỏ (chỗ kê sổ tối, quên nhắc đồ nóng, rơi khăn) và sửa dứt điểm trước ngày hội.
+  - Qua ba lượt đóng vai với Bác Hai làm khách thử, các bạn tự phát hiện lỗi nhỏ (chỗ kê sổ tối, quên đặt lót gỗ & khăn giấy khô cho ly nước lạnh, rơi khăn) và sửa dứt điểm trước ngày hội.
 - **Ý nghĩa / Điểm nhấn kể chuyện:** Dạy trẻ tinh thần trách nhiệm, hợp tác đồng đội và sự chu đáo trước khi bước vào ngày hội lớn.
 
 ### Chương 15: Phiên Chợ Thu Bồn — Tiền Đi Nuôi Sống, Đượm Tình Chúng Ta

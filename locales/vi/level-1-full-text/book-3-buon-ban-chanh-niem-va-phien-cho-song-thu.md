@@ -5,7 +5,7 @@
 
 ### Chương 11: Hội Cuối Năm Và Bàn Tay Chánh Niệm
 
-Những ngày giáp Tết, gió từ sông Thu Bồn thổi lên mang theo hương cúc vạn thọ và mùi bánh nướng thơm lừng khắp các ngõ xóm Kim Bồng. Chiều tối cuối tuần ấy, cả bến sông rực sáng ánh đèn lồng đỏ vàng nhân **hội cuối năm** đón người dân khắp vùng về vui chơi, sắm sửa. Quán nước mát cùng góc bày mấy món đồ gỗ nhỏ xinh của xưởng Bác Hai nằm ngay đầu bến thuyền nên khách ghé qua đông nghịt chưa từng thấy.
+Những ngày giáp Tết, gió từ sông Thu Bồn thổi lên mang theo hương cúc vạn thọ và mùi bánh nướng thơm lừng khắp các ngõ xóm Kim Bồng. Chiều tối cuối tuần ấy, cả bến phố rực sáng ánh đèn lồng đỏ vàng nhân **đêm hội hoa đăng dịp cuối năm** đón người dân khắp vùng về dạo chơi, ngắm phố. Quán nước mát cùng góc bày mấy món đồ gỗ nhỏ xinh của xưởng Bác Hai nằm ngay đầu bến thuyền nên khách ghé qua đông nghịt chưa từng thấy.
 
 Mới mở quầy chưa đầy nửa tiếng, trước bàn gỗ đã đứng chật hai hàng khách. Người gọi trà thảo mộc, người hỏi mua chiếc chong chóng gỗ, người giơ tờ tiền lớn chờ thối lại, lại có em nhỏ đứng bên cạnh níu tay mẹ đòi lấy nhanh chiếc kèn tre.
 
@@ -120,13 +120,13 @@ An im lặng hồi lâu, dõi mắt theo từng đợt sóng nhỏ lăn tăn tr�
 
 Bác Hai bước vào xưởng, mời An cùng ngồi đếm số tiền lãi mấy ngày qua — tổng cộng vừa tròn một trăm hai mươi nghìn đồng sau khi đã trả đủ tiền vốn — rồi hướng dẫn cậu chia thử vào ba chiếc hũ để làm mẫu:
 
-— Cháu xem này. Phần lớn nhất trong ba phần, ta bỏ vào hũ **Tiêu dùng** — đây là dòng nước chảy hằng ngày để nuôi sống xưởng mộc và nuôi lớp học nghề của bác cháu mình: dùng để mua thêm gỗ mít tốt, mua trà chanh tươi, mua giấy bút cho sổ thu chi, sắm thêm chiếc đục bén để làm ra những sản phẩm tốt hơn nữa. Nếu giữ chặt không chịu chi cho công việc cần thiết, thì dòng nước đứng khựng lại, xưởng cũng chẳng thể làm ra món đồ nào mới được!
+— Cháu xem này. Phần lớn nhất trong ba phần, sáu mươi nghìn đồng, ta bỏ vào hũ **Tiêu dùng** — đây là dòng nước chảy hằng ngày để nuôi sống xưởng mộc và nuôi lớp học nghề của bác cháu mình: dùng để mua thêm gỗ mít tốt, mua trà chanh tươi, mua giấy bút cho sổ thu chi, sắm thêm chiếc đục bén để làm ra những sản phẩm tốt hơn nữa. Nếu giữ chặt không chịu chi cho công việc cần thiết, thì dòng nước đứng khựng lại, xưởng cũng chẳng thể làm ra món đồ nào mới được!
 
 Bác chỉ tay sang chiếc hũ ở giữa, khẽ đặt bốn tờ mười nghìn đồng vào trong:
 
-— Phần bỏ vào hũ **Để dành** chính là lớp **phù sa** quý giá mà dòng sông giữ lại cho bãi bồi! Tiền để dành không phải để chôn giấu vì nỗi sợ hãi hay tham lam, mà để phòng khi trời nổi bão gió không mở chợ được, khi trong nhà có người ốm đau cần mua thuốc, hay khi bác cháu mình muốn đóng một chiếc ghe lớn hơn, học thêm một nghề mới. Có lớp phù sa dự trữ ấy, cây cối bên bờ mới xanh tốt vững vàng qua mùa hạn kéo dài.
+— Bốn mươi nghìn đồng bỏ vào hũ **Để dành** chính là lớp **phù sa** quý giá mà dòng sông giữ lại cho bãi bồi! Tiền để dành không phải để chôn giấu vì nỗi sợ hãi hay tham lam, mà để phòng khi trời nổi bão gió không mở chợ được, khi trong nhà có người ốm đau cần mua thuốc, hay khi bác cháu mình muốn đóng một chiếc ghe lớn hơn, học thêm một nghề mới. Có lớp phù sa dự trữ ấy, cây cối bên bờ mới xanh tốt vững vàng qua mùa hạn kéo dài.
 
-Cuối cùng, Bác Hai khẽ đặt phần tiền thứ ba vào chiếc hũ ngoài cùng, nắp gỗ đậy khẽ *cạch* một tiếng dịu dàng:
+Cuối cùng, Bác Hai khẽ đặt hai mươi nghìn đồng còn lại vào chiếc hũ ngoài cùng, nắp gỗ đậy khẽ *cạch* một tiếng dịu dàng:
 
 — Còn chiếc hũ **Sẻ chia** này là dòng nước trong lành nhất giữ cho lòng mình không bao giờ hóa thành ao tù. Một phần thành quả làm ra được gửi tới bà con gặp hoạn nạn sau mùa lũ, góp mua sách vở cho các em nhỏ khó khăn trong làng, hay trồng thêm hàng cây xanh dọc bến sông cho cả xóm cùng hưởng bóng mát. Khi đồng tiền biết đi giúp đỡ sự sống quanh mình, nó trở thành cầu nối ấm áp tình người chứ không còn là những con số lạnh lẽo nằm im trong hòm khóa nữa!
 
@@ -176,7 +176,7 @@ Ngay lập tức, cả nhóm nhỏ vào vai nhịp nhàng như một dàn nhạc
 
 Bên cạnh, bạn Tí vừa lắng nghe vừa ghi ngay một nét bút gọn gàng vào cột Thu trong sổ.
 
-Lần chạy thử đầu tiên trôi chảy gần như trọn vẹn, chỉ trừ lúc Minh hơi lúng túng làm rơi chiếc khăn lau bàn và An quên chưa nhắc khách cẩn thận đồ nóng khi bưng khay bánh mới nướng. Ngay lập tức, Tí cũng nhận ra chỗ bàn kê sổ thu chi hơi khuất bóng cây nên hơi tối, khó nhìn nét chữ. Bác Hai nhẹ nhàng khen các bạn nhỏ biết tự nhìn ra chỗ thiếu sót trong lúc chạy thử — bởi phát hiện ra lỗi nhỏ hôm nay chính là giúp ngày hội ngày mai diễn ra suôn sẻ.
+Lần chạy thử đầu tiên trôi chảy gần như trọn vẹn, chỉ trừ lúc Minh hơi lúng túng làm rơi chiếc khăn lau bàn và An quên chưa đặt thêm chiếc lót gỗ cùng khăn giấy khô khi trao ly nước mát lạnh đọng sương. Ngay lập tức, Tí cũng nhận ra chỗ bàn kê sổ thu chi hơi khuất bóng cây nên hơi tối, khó nhìn nét chữ. Bác Hai nhẹ nhàng khen các bạn nhỏ biết tự nhìn ra chỗ thiếu sót trong lúc chạy thử — bởi phát hiện ra lỗi nhỏ hôm nay chính là giúp ngày hội ngày mai diễn ra suôn sẻ.
 
 Cả nhóm liền kê lại chiếc bàn gỗ ra chỗ sáng hơn, đặt thêm chiếc khay nhỏ riêng để đựng giấy ăn và khăn lau, rồi đổi vai cho nhau chạy thử thêm hai lượt nữa. Lượt thứ hai, Hoa đóng vai một bà cụ đi chợ quên mang tiền lẻ, đưa hẳn tờ một trăm nghìn để mua chiếc bình hoa ba mươi nghìn; Minh thử làm người thu tiền, hơi run một chút ở bước đầu nhưng nhờ nhớ nhịp đếm tiến từ ba mươi nghìn lên năm mươi nghìn rồi một trăm nghìn nên cũng hoàn thành trơn tru. Đến lượt thứ ba, Tí và An tập tình huống hai vị khách cùng hỏi mua một lúc — An khẽ cúi đầu chào vị khách thứ hai xin chờ một nhịp bằng nụ cười điềm tĩnh, rồi hoàn tất xong trọn vẹn với vị khách đầu tiên mới quay sang tiếp đón chu đáo, không hề gấp, không hề ẩu như đêm hội tuần trước nữa.
 

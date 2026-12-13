@@ -42,7 +42,7 @@
 - **Nhân vật & Hình tượng trung tâm:** An, Bác Hai, ông phú ông, già làng và bà con Tây Nguyên, những gùi muối trắng.
 - **Từ khóa đúc kết:** Nhẹ – ai cũng cần – dễ chia nhỏ; **salarium → salary**.
 - **Diễn biến chi tiết:**
-  - Sáng sớm giao rương nhỏ cho phú ông rồi theo đoàn buôn gùi hàng vượt dốc lên buôn làng Tây Nguyên.
+  - Sáng sớm giao rương nhỏ cho phú ông (người làm của phú ông giúp đổi bình gốm mang gạo về sẵn cho bếp xưởng Bác Hai), rồi hai bác cháu theo đoàn buôn gùi hàng vượt dốc suốt ba ngày lên buôn làng Tây Nguyên.
   - Giữa buôn làng, bà con mang thổ cẩm, mật ong, quế, thảo dược ra đổi; rương nhỏ và gùi hàng mở ra toàn **muối trắng**.
   - Già làng và Bác Hai giải thích tận tường vì sao muối quý như sinh mệnh: giữ khỏe thần kinh và tiêu hóa, diệt khuẩn hút nước bảo quản thịt cá suốt mùa mưa rừng, công phu phơi muối biển vượt núi.
   - Bác Hai kể chuyện binh sĩ La Mã nhận lương bằng muối (*salarium* → *salary* trong tiếng Anh).
@@ -54,6 +54,6 @@
 - **Diễn biến chi tiết:**
   - Đường về gặp cơn mưa rừng lớn; đoàn buôn trú mưa dưới vòm đá, An nhận ra nếu mang muối gặp mưa sẽ tan chảy hết.
   - Bác Hai kể thêm hạn chế của vỏ ốc (dễ vỡ), lưỡi dao (nặng và nguy hiểm), thóc gạo (dễ mối mọt).
-  - Bác Hai rút ra xâu tiền xu đồng tròn lỗ vuông, giải thích triết lý *Trời tròn, Đất vuông* và cách xâu chuỗi mang đi xa, cùng nén bạc, thỏi vàng cho giao dịch lớn và công phu lò đúc tiền.
+  - Ông phú ông mở túi vải lấy ra mấy đồng tiền xu tròn lỗ vuông vừa mới được nhà vua ban hành đúc ngoài kinh đô cùng nén bạc nhỏ; Bác Hai giải thích triết lý *Trời tròn, Đất vuông*, cách xâu chuỗi mang đi xa và công phu lò đúc tiền.
   - An rút ra bốn phẩm chất của đồng tiền tốt trên đường trở về xưởng mộc Kim Bồng.
 - **Ý nghĩa / Điểm nhấn kể chuyện:** Khép Tuần 1 với sự ra đời của tiền kim loại bền vững và mang ý nghĩa vũ trụ hài hòa.

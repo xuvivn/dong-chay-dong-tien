@@ -9,7 +9,7 @@
 - **Câu chốt:** *"Biết đủ thì nhẹ cánh / Tham lam thì đắm thuyền."*
 - **Diễn biến chi tiết:**
   - Hai bác cháu chèo ghe xuôi sông Thu Bồn giao gỗ tại bến Faifo nhộn nhịp thuyền buồm trong nước và quốc tế.
-  - Gã gian thương dùng quả cân đòn khoét rỗng nhét mùn gỗ và giấu khoanh gỗ sơn màu giữa xâu tiền đồng lừa bác nông dân bán hồ tiêu, bị cụ già coi bến vạch trần.
+  - Gã gian thương dùng quả cân đòn đục đáy đổ thêm chì nặng giấu bên trong và giấu khoanh gỗ sơn màu giữa xâu tiền đồng lừa bác nông dân bán hồ tiêu, bị cụ già coi bến vạch trần.
   - Tối về xưởng bên đèn dầu, Bác Hai kể *Sự tích Cây Khế*: người em thật thà may túi ba gang đủ dùng và sẻ chia; người anh tham lam may túi mười hai gang rơi xuống biển.
 - **Ý nghĩa / Điểm nhấn kể chuyện:** Nhấn mạnh tiền bạc chỉ lành mạnh khi người cầm tiền biết giữ sự ngay thẳng và lòng biết đủ.
 
@@ -48,7 +48,7 @@
 - **Từ khóa đúc kết:** **Vốn – Doanh thu – Lãi – Lỗ** và **sổ thu chi minh bạch**.
 - **Diễn biến chi tiết:**
   - Chiều về, An vui mừng khoe hòm tiền đầy ắp `280.000đ` doanh thu.
-  - Bác Hai cùng An cộng lại tiền **vốn** mua chanh, mật ong, trà, kẹo, đá lạnh, củi đun và ly gốm bị sứt mẻ: tổng cộng `300.000đ`.
+  - Bác Hai cùng An cộng lại tiền **vốn** mua chanh, đường phèn, mật ong, trà, kẹo, đá lạnh, củi đun và ly gốm bị sứt mẻ: tổng cộng `300.000đ`.
   - An hụt hẫng buồn bã khi nhận ra mình bị **lỗ** `20.000đ` vì rót tràn, tặng thêm quên tính và mua thêm đá không ghi.
   - Bác Hai an ủi và hướng dẫn lập cuốn **sổ thu chi minh bạch** với hai cột Thu – Chi, giúp An phân biệt rành mạch bốn khái niệm *Vốn – Doanh thu – Lãi – Lỗ*.
 - **Ý nghĩa / Điểm nhấn kể chuyện:** Bài học tỉnh táo đầu tiên giúp trẻ hiểu tiền trong hòm chưa phải tiền lãi nếu chưa trừ đủ vốn.

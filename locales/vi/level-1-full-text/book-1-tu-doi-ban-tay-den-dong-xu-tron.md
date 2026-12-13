@@ -55,7 +55,7 @@ Bác Hai ngừng lời, nhìn ra dòng sông Thu Bồn đang lấp lánh ánh n�
 
 Bác Hai mỉm cười, đứng dậy vỗ nhẹ lên vai An:
 
-— Đúng lắm, cháu ạ. Mọi của cải trên đời này, trước khi có tên gọi là tiền hay bạc, đều bắt đầu từ mồ hôi và đôi bàn tay biết làm nên sự sống. Chiều nay, bác cháu mình sẽ bắt đầu bài học đầu tiên về trao đổi. Ngày mai, cháu sẽ mang một món đồ do chính xưởng mình làm ra để đi đổi lấy bữa cơm trưa xem sao nhé!
+— Đúng lắm, cháu ạ. Mọi của cải trên đời này, trước khi có tên gọi là tiền hay bạc, đều bắt đầu từ mồ hôi và đôi bàn tay biết làm nên sự sống. Chiều nay, bác cháu mình sẽ bắt đầu bài học đầu tiên về trao đổi. Ngày mai, cháu sẽ mang chiếc bình gốm bác mới đổi bằng chiếc ghế gỗ tuần trước ra bến chợ đổi lấy bữa cơm trưa xem sao nhé!
 
 An reo khẽ một tiếng, nhặt lại chiếc bào gỗ trên bàn. Lạ kỳ thay, lần này tay cậu không còn thấy rát như lúc sáng nữa; đường bào đầu tiên lướt nhẹ qua thớ gỗ mít, cuộn lên một dải phoi vàng mỏng tang, thơm dịu mùi nắng mới.
 
@@ -72,7 +72,7 @@ Sáng hôm sau, khi sương sớm trên mặt sông Thu Bồn còn chưa tan h�
 
 Bác Hai đặt chiếc bình vào đôi tay của An, dặn dò:
 
-— Hôm nay bác bận ghép xong bộ mộng bàn thờ cho nhà bên xóm. Cháu mang chiếc bình gốm này ra bến chợ đầu làng, đổi lấy hai bó rau cải xanh, một nắm hành lá và vài quả bí đỏ cho bữa trưa của hai bác cháu nhé.
+— Hôm nay bác bận ghép xong bộ mộng bàn thờ cho nhà bên xóm. Cháu mang chiếc bình gốm này ra bến chợ đầu làng, đổi lấy hai bó rau cải xanh và một quả bí đỏ cho bữa trưa của hai bác cháu nhé.
 
 An ôm chặt chiếc bình gốm vào lòng như ôm một báu vật, rảo bước dọc theo con đường đất đỏ ven sông. Qua hàng tre xanh rì rào, đi thêm một quãng nữa là tới bến chợ sáng. Chợ quê sớm mai rộn rã tiếng cười nói, tiếng mái chèo khua nước *tõm tõm* của mấy chiếc ghe chở rau củ từ bãi bồi cập bến.
 
@@ -82,7 +82,7 @@ An đi một vòng quanh các mẹt hàng trải lá chuối, mắt tìm ngườ
 
 Bà cụ ngẩng lên, nheo mắt nhìn chiếc bình gốm một lượt rồi cười hiền hậu, để lộ hàm răng nhuộm đen:
 
-— Ôi chao, bình đẹp quá! Nhà bà cũng vừa nứt mất chiếc bình cắm hoa trên bàn thờ. Nhưng một chiếc bình này dày dặn thế kia, đổi hai bó rau với một quả bí thì thiệt cho cháu quá! Bà thêm cho cháu một bó rau muống non và hai trái ớt đỏ nữa mới xứng nhé!
+— Ôi chao, bình đẹp quá! Nhà bà cũng vừa nứt mất chiếc bình cắm hoa trên bàn thờ. Nhưng một chiếc bình này dày dặn thế kia, đổi hai bó rau với một quả bí thì thiệt cho cháu quá! Bà thêm cho cháu một bó rau muống non và một nắm hành lá tươi nữa mới xứng nhé!
 
 An mừng rỡ gật đầu, cẩn thận đặt chiếc bình gốm xuống bên cạnh mẹt hàng rồi ôm bọc rau xanh tươi rói vào ngực. Trên đường quay về xưởng, gió sông thổi mát rượi, trong đầu cậu bé chín tuổi bỗng nảy ra một thắc mắc ngộ nghĩnh. Về tới xưởng, vừa đặt rổ rau lên chõng tre, An đã hỏi ngay Bác Hai:
 
@@ -114,7 +114,7 @@ Vị quận chúa đi thăm một vòng quanh đảo, thấy cách người trê
 
 Chàng mang những bọc hạt giống dưa hấu quý nhất — thứ hạt mà chỉ trên đảo mới gieo trồng thuần thục được — cùng những sọt dưa chín ngọt và sản vật của đảo ra thương lượng với vị quận chúa. Quý mến tấm lòng ngay thẳng và tài năng của chàng, vị quận chúa đồng ý trao đổi: nàng nhận lấy giống dưa hấu quý để mang về gieo trồng nơi đảo quốc kinh thương của mình, và nhượng lại cho Mai An Tiêm một con thuyền buôn lớn đầy đủ buồm cột, la bàn cùng lương thực đi đường.
 
-Từ ngày có thuyền buôn trong tay, Mai An Tiêm dong buồm đi khắp các bến cảng lân cận, rồi quay mũi trở về đất liền. Tiếng lành về thứ quả dưa đỏ ngọt mát theo những chuyến thuyền đi khắp nơi. Một ngày kia, có quả dưa ngon được dâng lên tận kinh đô. Vua Hùng ăn miếng dưa mát lịm, chợt nghe người kể lại hành trình tự lực và tấm lòng hiếu nghĩa của đứa con nuôi năm xưa, nhà vua bồi hồi xúc động, sai người xuống chiếu tha tội và đón Mai An Tiêm trở về trong niềm vui sum họp.
+Từ ngày có thuyền buôn trong tay, Mai An Tiêm dong buồm đi khắp các bến cảng lân cận, rồi quay mũi trở về đất liền. Tiếng lành về thứ quả dưa đỏ ngọt mát theo những chuyến thuyền đi khắp nơi. Một ngày kia, có quả dưa ngon được dâng lên tận kinh đô. Vua Hùng ăn miếng dưa mát lịm, chợt nghe người kể lại hành trình tự lực và tấm lòng hiếu nghĩa của người con trai tài đức năm xưa, nhà vua bồi hồi xúc động, sai người xuống chiếu tha tội và đón Mai An Tiêm trở về trong niềm vui sum họp.
 
 * * *
 
@@ -190,7 +190,7 @@ An bật cười thành tiếng:
 
 Về tới xưởng, Bác Hai chọn ngay những thanh gỗ tốt nhất, bắt đầu đo thước để đóng cho ông phú ông một chiếc rương nhỏ xinh bằng hai gang tay, nắp khít như đúc, bên ngoài gắn chiếc khóa đồng sáng loáng. An ngồi cạnh giữ thước cho bác cưa gỗ, nhưng trong đầu cậu vẫn vương vấn mãi một câu hỏi lớn hơn cả buổi chợ hôm nay:
 
-— Bác Hai ơi, lúc nãy ông phú ông bảo cần chiếc rương nhỏ có khóa để đựng *"tiền"* đi buôn trên Tây Nguyên. Nhưng hồi xưa đã có tờ tiền giấy hay đồng xu đâu? Rốt cuộc thứ *"tiền"* quý giá mà ông phú ông mang lên đại ngàn ấy là cái gì hả bác?
+— Bác Hai ơi, lúc nãy ông phú ông bảo cần chiếc rương nhỏ có khóa để đựng *"tiền"* đi buôn trên Tây Nguyên. Nhưng trước giờ đi chợ cháu chỉ thấy người ta mang gạo, mang dao, mang bình gốm đổi cho nhau, chứ đã thấy thứ gì gọi là *"tiền"* bao giờ đâu? Rốt cuộc thứ *"tiền"* quý giá mà ông phú ông mang lên đại ngàn ấy là cái gì hả bác?
 
 Bác Hai mỉm cười bí mật, đặt ngón tay lên môi:
 
@@ -205,13 +205,13 @@ Bác Hai mỉm cười bí mật, đặt ngón tay lên môi:
 
 ### Chương 4: Hạt Muối Lên Đại Ngàn
 
-Trời chưa sáng hẳn, tiếng gà gáy còn vọng từ bên kia sông Thu Bồn, An và Bác Hai đã có mặt tại bến tập kết của đoàn buôn nhà phú ông. Chiếc rương gỗ nhỏ đóng xong trong đêm nằm gọn ghẽ trong tay Bác Hai, khóa đồng ánh lên dưới ánh đuốc bập bùng. Phú ông mừng rỡ nhận chiếc rương, trao lại cho hai bác cháu chiếc bình gốm để về đổi dao và gạo, rồi còn vui vẻ đồng ý cho hai bác cháu nhập đoàn đi một chuyến lên vùng núi Tây Nguyên, phụ giúp gùi đồ để An được mở rộng tầm mắt.
+Trời chưa sáng hẳn, tiếng gà gáy còn vọng từ bên kia sông Thu Bồn, An và Bác Hai đã có mặt tại bến tập kết của đoàn buôn nhà phú ông. Chiếc rương gỗ nhỏ đóng xong trong đêm nằm gọn ghẽ trong tay Bác Hai, khóa đồng ánh lên dưới ánh đuốc bập bùng. Phú ông mừng rỡ nhận chiếc rương, mở nắp kiểm tra gioăng gỗ khít kín giúp giữ khô phần hàng mẫu quý nhất trong chuyến đi, rồi trao lại cho hai bác cháu chiếc bình gốm như đã hẹn. Biết hai bác cháu chuẩn bị theo đoàn đi xa mấy ngày, ông còn cho người làm thân tín chạy ngay ra bến giúp đổi chiếc bình gốm qua chú thợ rèn và cô bán gạo để mang hai bao gạo tám thơm cất sẵn vào bếp xưởng Bác Hai cho kịp bữa, rồi mới vui vẻ rước hai bác cháu nhập đoàn lên vùng núi Tây Nguyên, phụ giúp gùi đồ để An được mở rộng tầm mắt.
 
 Cả đoàn buôn có chừng mười người, vai mang những chiếc gùi mây đan kín, bên trên phủ lá chuối khô buộc chặt. An được Bác Hai chuẩn bị cho một chiếc gùi nhỏ vừa sức mình. Khi nhấc gùi lên vai, An thấy bọc hàng bên trong bọc vải dày không nặng nề cồng kềnh như rương gỗ, cũng không leng keng như kim loại, mà đầm tay, êm ái, hơi sột soạt khi lắc nhẹ.
 
-Đoàn người men theo con đường mòn ngược lên hướng tây, bỏ lại phía sau những cánh đồng lúa phẳng lặng để bước vào những con dốc đất đỏ bazan uốn lượn giữa rừng già đại ngàn. Tiếng suối đổ *ầm ào* qua ghềnh đá, tiếng vượn hú vang từ tán cây cổ thụ cao vút, mùi lá rừng và nhựa thông thơm nồng nàn trong gió núi. An bước thoăn thoắt theo nhịp chân của Bác Hai, trong lòng vẫn không ngừng đoán xem trong chiếc rương khóa đồng của phú ông và trong chiếc gùi trên vai mình đang cất giấu báu vật gì.
+Đoàn người men theo con đường mòn ngược lên hướng tây, bỏ lại phía sau những cánh đồng lúa phẳng lặng để bước vào những con dốc đất đỏ bazan uốn lượn giữa rừng già đại ngàn. Tiếng suối đổ *ầm ào* qua ghềnh đá, tiếng vượn hú vang từ tán cây cổ thụ cao vút, mùi lá rừng và nhựa thông thơm nồng nàn trong gió núi. An bước thoăn thoắt theo nhịp chân của Bác Hai, tối ngủ lại bên bếp lửa giữa trạm rừng, trong lòng vẫn không ngừng đoán xem trong chiếc rương khóa đồng của phú ông và trong chiếc gùi trên vai mình đang cất giấu báu vật gì.
 
-Qua hai con đèo cao, khi nắng trưa xiên thẳng qua kẽ lá xuống mái nhà rông cao vút ở giữa một buôn làng Tây Nguyên, già làng và bà con đã ra tận đầu dốc đón đoàn buôn dưới xuôi lên. Chiếu cói được trải rộng giữa sân nhà sàn. Người trong buôn mang ra nào là những tấm thổ cẩm dệt hoa văn rực rỡ, những ống nứa đựng mật ong rừng vàng óng sánh đặc, những bó vỏ quế thơm lừng và từng túi thảo dược quý hái từ đỉnh núi cao.
+Sau hai ngày vượt suối, leo qua hai con đèo cao, đến trưa ngày thứ ba, khi nắng xiên thẳng qua kẽ lá xuống mái nhà rông cao vút ở giữa một buôn làng Tây Nguyên, già làng và bà con đã ra tận đầu dốc đón đoàn buôn dưới xuôi lên. Chiếu cói được trải rộng giữa sân nhà sàn. Người trong buôn mang ra nào là những tấm thổ cẩm dệt hoa văn rực rỡ, những ống nứa đựng mật ong rừng vàng óng sánh đặc, những bó vỏ quế thơm lừng và từng túi thảo dược quý hái từ đỉnh núi cao.
 
 Phú ông mỉm cười, bước tới mở chốt chiếc khóa đồng trên chiếc rương gỗ nhỏ do chính Bác Hai đóng. Tiếp đó, mọi người lần lượt mở dây buộc trên miệng các chiếc gùi mây. Dưới ánh nắng rực rỡ của đại ngàn, hiện ra bên trong không phải vàng bạc hay gấm vóc, mà là những hạt kết tinh trắng muốt, lấp lánh như tuyết đọng: **Muối trắng**!
 
@@ -268,9 +268,9 @@ Ngồi nghe tiếng mưa gõ lộp bộp trên vòm đá, An bắt đầu hình 
 
 — Thế cuối cùng người ta tìm ra thứ gì mà mưa không tan, va đập không vỡ, để trăm năm cũng chẳng mối mọt hả bác? — An tò mò chống cằm hỏi.
 
-Bác Hai nheo mắt cười, thò tay vào chiếc túi vải nhỏ đeo bên thắt lưng mình, rút ra một xâu dây gai đỏ trên đó xâu chặt hơn chục đồng kim loại màu vàng sẫm, gõ nhẹ vào nhau nghe *lách cách* vui tai. Bác đặt một đồng xuống lòng bàn tay An.
+Nghe cậu bé hỏi đúng điều mình vừa cất giữ kỹ trong chuyến buôn trước từ kinh đô trở về, ông phú ông nheo mắt cười, thò tay vào chiếc túi vải nhỏ đeo kín bên thắt lưng mình, rút ra một xâu dây gai đỏ trên đó xâu chặt hơn chục đồng kim loại màu vàng sẫm, gõ nhẹ vào nhau nghe *lách cách* vui tai. Ông đặt một đồng xuống lòng bàn tay An, bảo đây là thứ tiền mới mà nhà vua vừa cho đúc ban hành để giúp thương nhân khắp vùng buôn bán đường dài thuận tiện hơn.
 
-An nâng niu ngắm nhìn thật kỹ: đồng tiền có hình tròn trịa, mặt ngoài đúc nổi mấy chữ cổ ngay ngắn, và ở chính giữa lại đục một **lỗ vuông vức** xuyên qua. An ngạc nhiên kêu lên:
+An nâng niu ngắm nhìn thật kỹ: đồng tiền có hình tròn trịa, mặt ngoài đúc nổi mấy chữ cổ ngay ngắn, và ở chính giữa lại đục một **lỗ vuông vức** xuyên qua. An ngạc nhiên quay sang Bác Hai kêu lên:
 
 — Bác ơi, sao đồng xu tròn xoe mà ở giữa lại đục lỗ hình vuông thế này ạ?
 
@@ -278,9 +278,9 @@ Bác Hai chỉ tay ra ngoài cửa hang, nơi màn mưa đang ngớt dần để
 
 — Đấy là trí tuệ tuyệt đẹp của người xưa đấy cháu. Nhà vua khi cho thợ rèn tuyển chọn kim loại quý để đúc tiền xu đã nghĩ đến hình ảnh quen thuộc nhất trong trời đất: **Trời tròn, Đất vuông**. Vòng tròn bên ngoài tượng trưng cho bầu trời bao la, dòng chảy luân chuyển không ngừng nghỉ từ tay người này sang tay người khác; còn lỗ vuông ở giữa tượng trưng cho mặt đất vững chãi, ngay thẳng và lòng người giữ nếp sống công bằng. Lỗ vuông ấy còn có một công dụng rất khéo: người ta chỉ cần luồn một sợi dây gai hay dây lụa qua lỗ vuông là xâu được hàng trăm đồng xu thành chuỗi gọn gàng, buộc ngang lưng hay cất trong chiếc rương khóa đồng của ông phú ông mà đi muôn dặm chẳng lo rơi rớt!
 
-An thử xỏ ngón tay út qua lỗ vuông của đồng xu, xoay tròn nhẹ nhàng rồi ngẫm nghĩ. Khi giao dịch nhỏ như mua bó rau, bát cháo, vài chiếc bánh thì người ta tách ra dùng từng đồng xu lẻ; khi đi buôn những chuyến hàng lớn như mua cả thuyền gỗ lim, cả kho lụa hay vài chục bao gạo thì chẳng cần đếm từng đồng mệt mỏi, mà đếm từng xâu tiền trăm đồng buộc gọn, hoặc dùng đến **nén bạc trắng** hình chữ nhật lấp lánh, **thỏi vàng ròng** đúc sẵn có đóng dấu kiểm định của triều đình cho gọn nhẹ mà giá trị lại lớn gấp trăm lần.
+An thử xỏ ngón tay út qua lỗ vuông của đồng xu, xoay tròn nhẹ nhàng rồi ngẫm nghĩ. Ông phú ông liền mở thêm ngăn nhỏ trong chiếc rương gỗ mít cho An xem cả một **nén bạc trắng** hình chữ nhật lấp lánh: khi giao dịch nhỏ như mua bó rau, bát cháo, vài chiếc bánh thì người ta tách ra dùng từng đồng xu lẻ; khi đi buôn những chuyến hàng lớn như mua cả thuyền gỗ lim, cả kho lụa hay vài chục bao gạo thì chẳng cần đếm từng đồng mệt mỏi, mà đếm từng xâu tiền trăm đồng buộc gọn, hoặc dùng đến **nén bạc trắng**, **thỏi vàng ròng** đúc sẵn có đóng dấu kiểm định của triều đình cho gọn nhẹ mà giá trị lại lớn gấp trăm lần.
 
-Bác Hai còn kể thêm cho An nghe về những lò đúc tiền ngày xưa: các bác thợ cả phải nhóm lò than đỏ rực suốt đêm, nung chảy đồng đỏ pha thiếc rồi rót cẩn thận vào từng khuôn đất nung Thanh Hà có khắc sẵn chữ nổi. Khi khuôn nguội, từng dây tiền xu được bẻ rời ra, đem mài giũa cạnh cho nhẵn mịn để không làm xước tay người dân khi cầm nắm, rồi xâu thành chuỗi dài đặt ngay ngắn vào rương khóa đồng. Cầm một đồng xu trên tay, An chợt cảm thấy cả sức nóng của lò đúc, bàn tay khéo léo của người thợ và niềm tin của cả một vùng đất cùng hội tụ trong khoanh kim loại nhỏ bé ấy.
+Bác Hai còn kể thêm cho An nghe về những lò đúc tiền ngoài kinh đô: các bác thợ cả phải nhóm lò than đỏ rực suốt đêm, nung chảy đồng đỏ pha thiếc rồi rót cẩn thận vào từng khuôn đất nung có khắc sẵn chữ nổi. Khi khuôn nguội, từng dây tiền xu được bẻ rời ra, đem mài giũa cạnh cho nhẵn mịn để không làm xước tay người dân khi cầm nắm, rồi xâu thành chuỗi dài đặt ngay ngắn vào rương khóa đồng. Cầm một đồng xu trên tay, An chợt cảm thấy cả sức nóng của lò đúc, bàn tay khéo léo của người thợ và niềm tin của cả một vùng đất cùng hội tụ trong khoanh kim loại nhỏ bé ấy.
 
 Trời tạnh mưa, nắng chiều xuyên qua kẽ lá rọi lấp lánh trên những giọt nước đọng quanh cửa hang. Tiếng chim rừng bắt đầu hót ríu rít trở lại sau cơn mưa gột rửa bụi đường. Cả đoàn buôn lại đứng dậy, siết chặt quai gùi tiếp tục xuống núi hướng về bến sông Thu Bồn. Vừa bước theo nhịp chân đều đặn của Bác Hai, An vừa khẽ tổng kết lại những điều mình mới khám phá suốt năm ngày qua, lòng vui như vừa nhặt được một chiếc chìa khóa mở ra kho tàng bí mật của cuộc sống.
 

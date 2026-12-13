@@ -19,7 +19,7 @@ Nói đoạn, gã rút từ dưới quầy lên một xâu tiền đồng đã b
 
 Đúng lúc ấy, một cụ già coi bến đứng gần đó bước tới, cầm lại chiếc cân đòn của gã gian thương lên soi kỹ dưới ánh nắng, rồi giơ lên cho bà con xung quanh cùng xem:
 
-— Ồ, sao quả cân sắt này lại được khoét rỗng một lỗ dưới đáy rồi nhét đầy mùn gỗ thế này? Cân như thế thì hai mươi lăm cân tiêu của người ta hóa thành hai mươi cân mất thôi! Còn xâu tiền kia nữa, thử tháo ra đếm trước mặt mọi người xem có đủ một trăm đồng không nào!
+— Ồ, sao đáy quả cân sắt này lại bị đục rồi đổ thêm chì nặng giấu kín bên trong thế này? Quả cân nặng hơn chuẩn thì hai mươi lăm cân tiêu của người ta chỉ kéo tới vạch hai mươi cân là đã thăng bằng mất rồi! Còn xâu tiền kia nữa, thử tháo ra đếm trước mặt mọi người xem có đủ một trăm đồng không nào!
 
 Gã gian thương tái mặt, ấp úng không nói nên lời. Khi sợi dây gai được cởi ra, giữa xâu tiền lộ ra mấy khoanh gỗ cắt tròn xoe sơn màu sẫm giả làm đồng xu kẹp ở đoạn giữa! Tiếng xì xào bất bình nổi lên khắp bến cảng. Gã gian thương xấu hổ vội vàng trả đủ tiền đúng cân nặng rồi lủi mất vào con hẻm nhỏ.
 
@@ -128,7 +128,7 @@ Bác Hai đứng lại dưới bóng râm đầu cầu, chỉ tay lên từng ch
 
 — Người Hội An quen gọi là Chùa Cầu, nhưng tên cổ trang trọng của cây cầu này là **Lai Viễn Kiều**. Cháu nghe từng chữ mà xem: **Lai** nghĩa là đến, **Viễn** nghĩa là phương xa, còn **Kiều** nghĩa là cây cầu. **Lai Viễn Kiều** chính là *cây cầu đón những người bạn từ phương xa tìm đến*!
 
-Nói rồi, Bác Hai nắm tay An bước từng bước chậm rãi qua sàn gỗ mát rượi của cây cầu. Qua nhịp cầu cổ ấy, cảm giác như dòng thời gian từ thuở bến Faifo xưa lặng lẽ nối liền sang phố chợ rộn ràng hôm nay. Đứng tựa lan can gỗ giữa cầu nhìn xuống mặt nước lấp lánh, Bác Hai thò tay vào túi áo, rút ra một **tờ tiền giấy màu xanh biếc** thật phẳng phiu, đặt nhẹ lên thành lan can gỗ ngay trước mặt An.
+Nói rồi, Bác Hai nắm tay An bước từng bước chậm rãi qua sàn gỗ mát rượi của cây cầu. Qua nhịp cầu cổ ấy, cảm giác như dòng thời gian từ thuở bến Faifo xưa lặng lẽ nối liền sang phố chợ rộn ràng hôm nay. Đứng tựa lan can gỗ giữa cầu nhìn xuống mặt nước lấp lánh, Bác Hai thò tay vào túi áo, rút ra một **tờ tiền hai mươi nghìn màu xanh biếc** thật phẳng phiu, đặt nhẹ lên thành lan can gỗ ngay trước mặt An.
 
 An reo lên một tiếng thật to, mắt sáng rực như vừa khám phá ra một bí mật kỳ thú:
 
@@ -138,11 +138,11 @@ An reo lên một tiếng thật to, mắt sáng rực như vừa khám phá ra 
 
 Hai bác cháu tìm một bậc thềm đá mát rượi dưới gốc cây bàng già bên đầu cầu. Bác Hai xếp lần lượt từ tờ tiền nhỏ nhất đến tờ tiền lớn nhất thành một hàng ngay ngắn trước mắt An. Với An lúc này, những tờ tiền không còn là những mảnh giấy vô tri để đếm mua bán nữa, mà hóa thành một tập tranh kể chuyện sống động về lao động và đất nước.
 
-Bác Hai cầm lên **tờ một nghìn đồng** màu tím sẫm cũ kỹ mà quen thuộc:
+Bác Hai cầm lên **tờ một nghìn đồng** màu tím nâu quen thuộc:
 
 — Cháu nhìn xem, trên mặt sau tờ một nghìn đồng là hình **những chú voi Tây Nguyên** đang bước đi vững chãi kéo gỗ giữa đại ngàn xanh thẳm — đúng miền núi cao nơi hôm trước bác cháu mình gùi muối lên thăm buôn làng đấy!
 
-Kế bên là **tờ hai nghìn đồng** màu xám trắng thanh nhã. An nhìn chăm chú vào bức tranh trên tờ tiền rồi nhận ra ngay:
+Kế bên là **tờ hai nghìn đồng** màu xám nâu thanh nhã. An nhìn chăm chú vào bức tranh trên tờ tiền rồi nhận ra ngay:
 
 — À! Trên tờ hai nghìn đồng là hình **các cô công nhân trong xưởng dệt** đang đứng bên những dãy máy kéo sợi và khung dệt vải dài tít tắp! Giống như xóm lụa Thu Bồn quê mình bước sang thời máy móc hiện đại vậy bác nhỉ!
 
@@ -152,9 +152,9 @@ Sang đến **tờ năm nghìn đồng** màu xanh lơ mát mắt, Bác Hai ch�
 
 Qua khỏi **tờ hai mươi nghìn đồng** xanh biếc in hình **Lai Viễn Kiều**, hai bác cháu dừng lại thật lâu bên **tờ năm mươi nghìn đồng** màu hồng tím trang nhã. Trên mặt tiền hiện ra dáng mái ngói cổ kính soi bóng bên dòng sông Hương hiền hòa: đó là **Phu Văn Lâu và Nghênh Lương Đình** ở kinh thành Huế trầm mặc.
 
-Cầm lên **tờ một trăm nghìn đồng** màu xanh lá cây đậm, Bác Hai chỉ vào cổng Tam Quan uy nghiêm mang nét chữ cổ cùng mái ngói rêu phong nấp dưới tán đa già:
+Cầm lên **tờ một trăm nghìn đồng** màu xanh lá cây đậm, Bác Hai chỉ vào gác **Khuê Văn Các** cổ kính với mái ngói rêu phong và ô cửa tròn nấp dưới tán đa già:
 
-— Đây là **Văn Miếu – Quốc Tử Giám** ở thủ đô Hà Nội, ngôi trường đại học đầu tiên của nước mình suốt gần một nghìn năm qua. Người xưa đặt ngôi trường cổ kính ấy lên tờ tiền lớn như một lời nhắc nhở âm thầm: muốn làm ăn lâu bền và giàu có thật sự, con người không chỉ giỏi đếm tiền, mà phải biết giữ gìn đạo học, lễ nghĩa và sự hiểu biết!
+— Đây là gác Khuê Văn Các tại **Văn Miếu – Quốc Tử Giám** ở thủ đô Hà Nội, ngôi trường đại học đầu tiên của nước mình suốt gần một nghìn năm qua. Người xưa đặt ngôi trường cổ kính ấy lên tờ tiền lớn như một lời nhắc nhở âm thầm: muốn làm ăn lâu bền và giàu có thật sự, con người không chỉ giỏi đếm tiền, mà phải biết giữ gìn đạo học, lễ nghĩa và sự hiểu biết!
 
 Ánh nắng trưa dịu nhẹ xuyên qua tán bàng rọi lên **tờ hai trăm nghìn đồng** màu đỏ nâu rực rỡ, làm nổi bật hình ảnh **Vịnh Hạ Long** với hàng nghìn hòn đảo đá vôi kỳ vĩ nhấp nhô trên mặt biển và Hòn Đỉnh Hương sừng sững giữa làn nước xanh ngọc biếc. An ngắm nhìn những cánh buồm nhỏ xíu lướt qua chân núi đá trên mặt tiền mà tưởng như nghe thấy cả tiếng sóng vỗ ngoài vịnh Bắc Bộ xa xôi.
 
@@ -185,9 +185,9 @@ Thế nhưng chỉ mới có ba vị khách cùng gọi nước một lúc, đ�
 
 Bác Hai đứng ở góc hiên xưởng quan sát từ đầu, bèn nhẹ nhàng bước ra đỡ lời mời khách ngồi xuống bóng râm, rót thêm cho bác thợ sơn chén trà đá nhỏ rồi bảo An:
 
-— Bình tĩnh nào, cháu! Làm tính mà vội vàng nhẩm rối trong đầu thì thế nào cũng sai. Trước hết, khi cộng nhiều món hàng, cháu nhớ bài học đầu tiên trên lớp không: **đặt phép cộng hàng dọc cho thật thẳng hàng, thẳng cột**, từ hàng nhỏ bên phải là hàng đơn vị, hàng trăm, hàng nghìn rồi mới sang hàng lớn bên trái là hàng chục nghìn! Thẳng cột thì không bao giờ cộng râu ông nọ cắm cằm bà kia được!
+— Bình tĩnh nào, cháu! Làm tính mà vội vàng nhẩm rối trong đầu thì thế nào cũng sai. Trước hết, khi cộng nhiều món hàng, cháu nhớ bài học đầu tiên trên lớp không: **đặt phép cộng hàng dọc cho thật thẳng hàng, thẳng cột**, từ hàng nhỏ bên phải là hàng đơn vị, hàng chục, hàng trăm, hàng nghìn rồi mới sang hàng lớn bên trái là hàng chục nghìn! Thẳng cột thì không bao giờ cộng râu ông nọ cắm cằm bà kia được!
 
-An hít một hơi thật sâu, viết lại ngay ngắn phép tính trên tờ giấy trắng theo đúng hàng dọc: `15.000` cộng `15.000` cộng `10.000` cộng `10.000` thành từng cột thẳng tắp. Cậu bắt đầu cộng từ cột hàng đơn vị bên phải toàn những số không tròn trĩnh, sang cột hàng nghìn lấy năm cộng năm bằng mười nhớ một sang hàng chục nghìn, rồi cộng cột hàng chục nghìn từ trên xuống dưới — chỉ trong nháy mắt ra ngay con số `50.000 đồng` không lệch lấy một xu nào! Cậu đặt bút gạch ngang một nét thẳng thớm dưới phép tính mà lòng bỗng thấy nhẹ nhõm hẳn đi, chẳng còn rối rắm như lúc nãy nữa.
+An hít một hơi thật sâu, viết lại ngay ngắn phép tính trên tờ giấy trắng theo đúng hàng dọc: `15.000` cộng `15.000` cộng `10.000` cộng `10.000` thành từng cột thẳng tắp. Cậu bắt đầu cộng từ ba cột bên phải: hàng đơn vị, hàng chục đến hàng trăm đều là những số không tròn trĩnh; sang cột hàng nghìn lấy năm cộng năm bằng mười, viết không nhớ một sang hàng chục nghìn; rồi cộng cột hàng chục nghìn từ trên xuống dưới thành năm — chỉ trong nháy mắt ra ngay con số `50.000 đồng` không lệch lấy một xu nào! Cậu đặt bút gạch ngang một nét thẳng thớm dưới phép tính mà lòng bỗng thấy nhẹ nhõm hẳn đi, chẳng còn rối rắm như lúc nãy nữa.
 
 — Đúng rồi đấy, cháu! Đặt thẳng cột từ nhỏ sang lớn như xếp hàng gạch xây tường thì không bao giờ đổ! — Bác Hai gật đầu khích lệ — Và bây giờ đến bí quyết thứ hai, bí quyết của những người bán hàng giỏi nhất ở bến chợ Hội An. Khi **thối tiền thừa** cho khách, cháu đừng cố trừ ngược nhọc đầu làm gì! Hãy dùng **kỹ thuật đếm tiến từ giá món hàng lên cho tròn chục**, rồi đếm tiếp lên cho tới đúng số tiền khách đưa. Và nhớ điều này cực kỳ quan trọng: **phải đếm to, rõ ràng từng tờ ngay trước mặt cho khách cùng nghe!**
 
@@ -240,7 +240,7 @@ An háo hức đổ xấp tiền trong hòm ra thành từng chồng ngay ngắn
 
 Bác Hai gật đầu, ghi con số `280.000` vào một cột trên trang giấy, rồi mở tờ giấy ghi chép buổi sáng của bác ra đặt ngay bên cạnh:
 
-— Nào, số tiền `280.000` đồng nằm trong hòm này gọi là **Doanh thu** — tức là toàn bộ số tiền thu được từ việc bán hàng trong ngày hôm nay. Thế nhưng, để có hai bình nước thơm ngon và đĩa kẹo ấy bán cho khách, sáng sớm bác đã phải mang tiền đi mua nguyên liệu. Ta cùng cộng lại số tiền **Vốn** đã bỏ ra nhé: tiền mua chanh tươi, mật ong rừng và lá trà vối hết một trăm năm mươi nghìn đồng; tiền mua kẹo mè xửng hết tám mươi nghìn đồng; tiền mua đá lạnh lúc sáng và mua thêm đá lúc trưa khi trời nắng gắt hết bốn mươi nghìn đồng; cộng thêm ba mươi nghìn đồng tiền củi đun và mấy chiếc ly gốm lỡ tay làm sứt mẻ lúc trưa khi lau dọn nữa...
+— Nào, số tiền `280.000` đồng nằm trong hòm này gọi là **Doanh thu** — tức là toàn bộ số tiền thu được từ việc bán hàng trong ngày hôm nay. Thế nhưng, để có hai bình nước thơm ngon và đĩa kẹo ấy bán cho khách, sáng sớm bác đã phải mang tiền đi mua nguyên liệu. Ta cùng cộng lại số tiền **Vốn** đã bỏ ra nhé: tiền mua chanh tươi, đường phèn, mật ong rừng và lá trà vối hết một trăm năm mươi nghìn đồng; tiền mua kẹo mè xửng hết tám mươi nghìn đồng; tiền mua đá lạnh lúc sáng và mua thêm đá lúc trưa khi trời nắng gắt hết bốn mươi nghìn đồng; cộng thêm ba mươi nghìn đồng tiền củi đun và mấy chiếc ly gốm lỡ tay làm sứt mẻ lúc trưa khi lau dọn nữa...
 
 An cầm bút chì đặt phép cộng hàng dọc cho cột bên kia: `150.000 + 80.000 + 40.000 + 30.000`. Khi gạch ngang nét cuối cùng và nhìn thấy con số kết quả hiện ra trước mắt, nụ cười trên môi cậu bé bỗng tắt hẳn.
 
@@ -266,7 +266,7 @@ Bác Hai mở trang đầu tiên của cuốn sổ bìa nâu mới tinh, lấy t
 
 — Thứ nhất là **Vốn**: toàn bộ số tiền bỏ ra từ đầu để mua nguyên liệu, dụng cụ, chuẩn bị hàng hóa — kể cả bó củi đun hay gói đá mua bổ sung giữa trưa cũng phải ghi vào đầy đủ. Thứ hai là **Doanh thu**: toàn bộ số tiền thu vào hòm sau khi bán hàng, chưa trừ chi phí. Thứ ba là **Lãi**: khi Doanh thu *lớn hơn* Vốn — phần dôi ra ấy mới thực sự là thành quả lao động nuôi sống mình và giúp xưởng phát triển. Và thứ tư là **Lỗ**: khi Doanh thu *nhỏ hơn* Vốn — giống như bài học hai mươi nghìn hôm nay của bác cháu mình vậy!
 
-An lau nhẹ khóe mắt, cầm cây bút chì nắn nót chép lại từng khoản chi sáng nay và từng ly nước đã bán trong ngày vào hai cột Thu và Chi trên trang sổ mới. Viết tới dòng cuối cùng, cậu bỗng nhận ra một điều thật thú vị: chỉ cần hôm nay cậu giữ tay rót đều đặn không để tràn, không làm sứt mẻ cái ly gốm nào, và bán thêm được hai ly nước nữa thôi thì doanh thu đã vượt lên ba trăm mười nghìn, biến khoản lỗ thành mười nghìn tiền lãi đầu tiên rồi! Dù hôm nay lỗ mất hai mươi nghìn đồng, nhưng khi khép cuốn sổ thu chi gọn gàng lại, An lại thấy đầu óc mình sáng tỏ hẳn ra, vững vàng hơn rất nhiều so với lúc cậu còn ngây thơ ôm chiếc hòm tiền nặng tay chạy vào xưởng.
+An lau nhẹ khóe mắt, cầm cây bút chì nắn nót chép lại từng khoản chi sáng nay và từng ly nước đã bán trong ngày vào hai cột Thu và Chi trên trang sổ mới. Viết tới dòng cuối cùng, cậu bỗng nhận ra một điều thật thú vị: chỉ cần hôm nay cậu giữ tay rót gọn gàng không để tràn mất hai ly nước — bán thêm đúng hai ly nữa là doanh thu đã vượt lên ba trăm mười nghìn đồng, biến khoản lỗ hai mươi nghìn thành mười nghìn tiền lãi đầu tiên rồi; chưa kể nếu không làm sứt mẻ chiếc ly gốm nào thì tiền vốn bỏ ra còn nhẹ hơn nữa! Dù hôm nay lỗ mất hai mươi nghìn đồng, nhưng khi khép cuốn sổ thu chi gọn gàng lại, An lại thấy đầu óc mình sáng tỏ hẳn ra, vững vàng hơn rất nhiều so với lúc cậu còn ngây thơ ôm chiếc hòm tiền nặng tay chạy vào xưởng.
 
 #### Lưu ý giọng kể
 - **Nhịp kể:** Tươi vui, ríu rít ở đầu chương khi An ôm hòm tiền khoe; hạ chậm, chùng xuống đầy đồng cảm khi phát hiện bị lỗ; rồi sáng rõ, điềm tĩnh và nâng đỡ khi Bác Hai giảng về sổ thu chi.
